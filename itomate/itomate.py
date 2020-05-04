@@ -130,7 +130,7 @@ def parse_arguments():
         epilog=textwrap.dedent("""\
         For details on creating configuration files, please head to:
 
-        https://github.com/kamranahmedse/itomate
+        https://github.com/galaxyb-dark/itomate
         """),
         formatter_class=argparse.RawTextHelpFormatter,
     )
